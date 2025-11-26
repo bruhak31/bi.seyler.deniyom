@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Bana Derdini Yaz</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: #f3f4f6;
+      margin: 0;
+    }
+    .kutu {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 320px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    textarea {
+      width: 100%;
+      height: 120px;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      resize: none;
+      font-size: 14px;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 10px;
+      border: none;
+      border-radius: 6px;
+      background: #2563eb;
+      color: white;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    .sonuc {
+      margin-top: 15px;
+      padding: 10px;
+      background: #e0f2fe;
+      border-radius: 6px;
+      font-weight: bold;
+      display: none;
+      white-space: pre-line; /* ASCII art'ın bozulmaması için */
+      font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="kutu">
+    <h3>Bana Derdini Yaz</h3>
+    <textarea id="derdin"></textarea>
+    <button onclick="coz()">Tıkla Derdini Çözeyim</button>
+
+    <div id="sonuc" class="sonuc">
+      ∧,,,∧
+(  ̳• · • ̳)
+/    づ♡ hep yüzün gülsün
+    </div>
+  </div>
+
+  <script>
+    function coz() {
+      document.getElementById("sonuc").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
